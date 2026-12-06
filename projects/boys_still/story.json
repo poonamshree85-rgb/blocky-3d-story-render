@@ -36,13 +36,24 @@
           }
         }
       },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 10,
+          "area": [-5, -35, 8, -14],
+          "walk": 0.8,
+          "bothWays": true,
+          "mood": "happyArcs",
+          "seed": 7
+        }
+      ],
       "actors": [
         {
           "character": "leo",
           "pos": [-2.2, -2.0],
           "yaw": 18,
           "clips": [
-            { "clip": "wave", "f": 0 }
+            { "clip": "wave", "at": 0 }
           ],
           "faces": [
             { "f": 0, "v": "bigHappy" }
@@ -53,7 +64,7 @@
           "pos": [1.8, -2.8],
           "yaw": -22,
           "clips": [
-            { "clip": "handUpQuick", "f": 0 }
+            { "clip": "handUpQuick", "at": 0 }
           ],
           "faces": [
             { "f": 0, "v": "smug" }

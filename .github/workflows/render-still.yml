@@ -29,8 +29,8 @@ jobs:
       - name: Build boys_still project
         run: npx tsx scripts/build-video.ts projects/boys_still
 
-      - name: Render single still frame (frame 24)
-        run: npx remotion still src/index.ts Final out/boys_still.png --props=projects/boys_still/final.json --frame=24
+      - name: Render single still frame (frame 15)
+        run: npx remotion still src/index.ts Final out/boys_still.png --props=projects/boys_still/final.json --frame=15
 
       - name: Upload rendered still
         uses: actions/upload-artifact@v4

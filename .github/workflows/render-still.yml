@@ -1,0 +1,40 @@
+name: Render Blocky 3D Still
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  render-still:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --no-frozen-lockfile --shamefully-hoist
+
+      - name: Build example project
+        run: npx tsx scripts/build-video.ts projects/example
+
+      - name: Render single still frame (frame 30)
+        run: npx remotion still src/index.ts Final out/example_still.png --props=projects/example/final.json --frame=30
+
+      - name: Upload rendered still
+        uses: actions/upload-artifact@v4
+        with:
+          name: blocky-still-frame
+          path: out/example_still.png

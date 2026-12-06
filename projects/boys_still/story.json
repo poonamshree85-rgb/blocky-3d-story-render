@@ -1,0 +1,81 @@
+{
+  "audio": "",
+  "names": [],
+  "sfx": [],
+  "shots": [
+    {
+      "id": "1_boys_street",
+      "cue": 0,
+      "set": "fireStreet",
+      "look": "DAY_SUN",
+      "shadow": {
+        "focus": [0, 0, -6],
+        "extent": 45
+      },
+      "setParams": {
+        "houses": {
+          "lit": 0.2
+        }
+      },
+      "lookOverrides": {
+        "fog": {
+          "color": "#c4d2ec",
+          "density": 0.0038
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#d8e8ff",
+            "ground": "#6e6256",
+            "intensity": 1.4
+          },
+          "key": {
+            "color": "#fff3df",
+            "intensity": 2.2,
+            "from": [0.45, 0.85, 0.7],
+            "shadow": true
+          }
+        }
+      },
+      "actors": [
+        {
+          "character": "leo",
+          "pos": [-2.2, -2.0],
+          "yaw": 18,
+          "clips": [
+            { "clip": "wave", "f": 0 }
+          ],
+          "faces": [
+            { "f": 0, "v": "bigHappy" }
+          ]
+        },
+        {
+          "character": "max",
+          "pos": [1.8, -2.8],
+          "yaw": -22,
+          "clips": [
+            { "clip": "handUpQuick", "f": 0 }
+          ],
+          "faces": [
+            { "f": 0, "v": "smug" }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [0.2, 4.1, 10.2],
+            "target": [-0.2, 3.6, -2.4]
+          },
+          {
+            "u": 1,
+            "pos": [0.0, 4.1, 9.2],
+            "target": [-0.2, 3.6, -2.4],
+            "ease": "linear"
+          }
+        ]
+      }
+    }
+  ]
+}

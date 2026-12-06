@@ -1,0 +1,20 @@
+{
+  "leo": {
+    "skin": "#e8b490",
+    "hair": { "style": "spikyTop", "color": "#1c1a1a" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#26549c", "strip": "#f4f2ee", "trim": "#f2c230" },
+      "sleeves": { "color": "#26549c", "length": 1, "cuff": "#f4f2ee" },
+      "legs": { "color": "#222a38", "length": 1, "shoes": "#f4f2ee" }
+    }
+  },
+  "max": {
+    "skin": "#c68b62",
+    "hair": { "style": "sidePart", "color": "#3d2618" },
+    "outfit": {
+      "torso": { "kind": "plaid", "color": "#c93b3b", "color2": "#1c1a1a" },
+      "sleeves": { "color": "#c93b3b", "length": 0.45 },
+      "legs": { "color": "#2b3240", "length": 1, "shoes": "#141826" }
+    }
+  }
+}

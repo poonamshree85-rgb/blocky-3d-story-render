@@ -26,14 +26,14 @@ jobs:
       - name: Install dependencies
         run: pnpm install --no-frozen-lockfile --shamefully-hoist
 
-      - name: Build example project
-        run: npx tsx scripts/build-video.ts projects/example
+      - name: Build boys_still project
+        run: npx tsx scripts/build-video.ts projects/boys_still
 
-      - name: Render single still frame (frame 30)
-        run: npx remotion still src/index.ts Final out/example_still.png --props=projects/example/final.json --frame=30
+      - name: Render single still frame (frame 24)
+        run: npx remotion still src/index.ts Final out/boys_still.png --props=projects/boys_still/final.json --frame=24
 
       - name: Upload rendered still
         uses: actions/upload-artifact@v4
         with:
-          name: blocky-still-frame
-          path: out/example_still.png
+          name: blocky-boys-still
+          path: out/boys_still.png
